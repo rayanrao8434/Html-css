@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0b3c5d;
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #0b3c5d;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 420px;
+    background: linear-gradient(
+        rgba(11,60,93,0.85),
+        rgba(11,60,93,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero button {
+    padding: 12px 30px;
+    margin-top: 20px;
+    border: none;
+    background: #f4c430;
+    color: #0b3c5d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* PRODUCT */
+.product {
+    padding: 60px;
+    text-align: center;
+    background: #e6f2f8;
+}
+
+.product h2 {
+    color: #0b3c5d;
+}
+
+.product-box {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.card {
+    width: 250px;
+}
+
+.icon {
+    font-size: 40px;
+    color: #f4c430;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    padding: 60px;
+    background: #f2f2f2;
+}
+
+.about img {
+    width: 300px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    text-align: center;
+    padding: 60px;
+}
+
+.testimonial img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #0b3c5d;
+    padding: 30px;
+    text-align: center;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 260px;
+}
+
+.newsletter button {
+    padding: 10px 25px;
+    background: #f4c430;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #e6f2f8;
+}
+
+.footer-box a {
+    display: block;
+    color: #0b3c5d;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+copyright {
+    text-align: center;
+}
+
+.copyright {
+    text-align: center;
+    padding: 15px;
+    background: #0b3c5d;
+    color: white;
+}
